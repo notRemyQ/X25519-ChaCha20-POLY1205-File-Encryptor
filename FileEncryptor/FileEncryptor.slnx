@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="../../source/repos/ChachaCURRENT/stub/stub.vcxproj" Id="1d491f24-75f6-45dd-954e-c08e691b9a4b" />
+  <Project Path="../../source/repos/ChachaCURRENT/stub2/stub2.vcxproj" Id="77dd3010-2bb7-443e-8131-84ea8ca89eb7" />
+  <Project Path="Builder/Builder.vcxproj" Id="f01b9739-f16c-4637-94f8-d487a31b8e9f" />
+</Solution>
